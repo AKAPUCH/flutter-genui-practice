@@ -38,6 +38,8 @@ dependencies:
   flutter_bloc: ^9.1.1
   genui: ^0.6.0
   genui_a2ui: ^0.6.0
+  dartantic_ai: ^2.1.1
+  genui_dartantic: ^0.6.0
   genui_firebase_ai: ^0.6.0
   firebase_core:
   go_router: ^17.0.1

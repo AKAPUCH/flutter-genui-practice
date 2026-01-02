@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:gen_ui_practice/data_source/remote/open_ai/open_ai_generator.dart';
 import 'package:gen_ui_practice/home/bloc/home_bloc.dart';
 import 'package:genui/genui.dart';
 import 'package:genui_firebase_ai/genui_firebase_ai.dart';
@@ -30,11 +31,12 @@ class _HomeViewState extends State<HomeView> {
   final A2uiMessageProcessor genuiMessageProcessor = A2uiMessageProcessor(
     catalogs: [CoreCatalogItems.asCatalog()],
   );
-  final contentGenerator = FirebaseAiContentGenerator(
-    catalog: CoreCatalogItems.asCatalog(),
-  );
+  final generator = OpenAiGenerator.instance;
+  // final contentGenerator = FirebaseAiContentGenerator(
+  //   catalog: CoreCatalogItems.asCatalog(),
+  // );
   late final genUiConversation = GenUiConversation(
-    contentGenerator: contentGenerator,
+    contentGenerator: generator,
     a2uiMessageProcessor: genuiMessageProcessor,
     onSurfaceAdded: (surfaceInfo) {
       widget.bloc.add(HomeSurfaceAddEvent(surfeceId: surfaceInfo.surfaceId));
