@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850735717954",
+    "project_id": "fir-gen-ui-ai",
+    "storage_bucket": "fir-gen-ui-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850735717954:android:84b3e0d07db95ef773d7db",
+        "android_client_info": {
+          "package_name": "com.example.gen_ui_practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA26bgnt0APoYD7kd_HM4AE4YNUt_6rH0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
